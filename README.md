@@ -1,17 +1,26 @@
-# ecocanje
+# EcoCanje
 
-A new Flutter project.
+App para intercambiar ropa. Publicas una prenda que ya no usas y pides otra a cambio.
 
-## Getting Started
+## Cómo descargarla (Android)
 
-This project is a starting point for a Flutter application.
+1. Entra a este link desde tu celular: https://github.com/Dele5457A/Encoje/tags
+2. En **v1.0.0**, toca **Downloads**.
+3. Elige **app-release.apk** y se descarga.
+4. Ábrelo. Si Android lo bloquea, toca **Configuración** y activa **Permitir desde esta fuente**.
+5. Toca **Instalar** y luego **Abrir**.
 
-A few resources to get you started if this is your first Flutter project:
+Solo funciona en Android.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Nota
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Los datos se guardan en cada celular. Cada persona ve solo sus propias prendas.
+
+## Para correr el código
+
+```
+git clone https://github.com/Dele5457A/Encoje.git
+cd Encoje
+flutter pub get
+flutter run
+```
